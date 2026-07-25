@@ -24,8 +24,7 @@ public class ERDataProcessorTest {
 
         // Location of the exchange-rate file.
         String filePath = 
-        		"C:\\Users\\seand\\OneDrive\\Coding\\University Portfolio\\"
-        		+ "CIS1112 Eclipse - Challenge Tasks\\Week_03\\Task_03\\example.cf";
+        		"File Path here";
 
         /*
          * Creates an ERFReader object.
